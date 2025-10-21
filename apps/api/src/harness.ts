@@ -120,7 +120,8 @@ const logger = {
 function waitForPort(
   port: number,
   host: string,
-  timeoutMs = 30000,
+  /* timeoutMs = 30000, */
+  timeoutMs = 90000,
 ): Promise<void> {
   return new Promise((resolve, reject) => {
     const timeout = setTimeout(() => {
